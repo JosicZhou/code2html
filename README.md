@@ -65,3 +65,10 @@ npx serve -p 8080
 - 纯前端实现，无需后端
 - Highlight.js 语法高亮
 - File System Access API（选择保存位置）
+
+## 部署到 GitHub Pages
+
+1. 在 GitHub 创建仓库 `code2html`
+2. 在仓库 **Settings → Pages** 中，Source 选择 **Deploy from a branch**
+3. Branch 选择 `main`，Folder 选择 `/ (root)`，保存
+4. 推送代码后，站点将发布到 `https://josiczhou.github.io/code2html/`
